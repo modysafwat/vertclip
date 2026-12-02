@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vertclip"
+version = "0.1.0"
+description = "Cut vertical 9:16 video clips with animated captions using ffmpeg"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Mohamed Hesham" },
+]
+keywords = ["video", "ffmpeg", "vertical", "shorts", "captions", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.urls]
+Homepage = "https://github.com/"
+Repository = "https://github.com/"
+
+[project.scripts]
+vertclip = "vertclip.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vertclip*"]

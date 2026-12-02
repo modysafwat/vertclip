@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Generated media (never commit test outputs)
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# Local test inputs
+test_input*.mp4
